@@ -1,28 +1,12 @@
 {
   "market": {
-    "exit_code": 2,
-    "failed_tickers": {
-      "security_2c779e81c27b78c556bb": "required_session_missing",
-      "security_3853e54c619d597dcaa1": "required_session_missing",
-      "security_567d0d575bbd30aaa91d": "required_session_missing",
-      "security_798e2fb944d740aca308": "required_session_missing",
-      "security_89969b7dac39b7db5661": "required_session_missing",
-      "security_8b703a8adf5f864acaa4": "required_session_missing",
-      "security_96ba305ee7cd586bc348": "required_session_missing",
-      "security_cc4dcb8f002b61dffe00": "required_session_missing",
-      "security_ccb25582c0392492fe9e": "required_session_missing",
-      "security_d08d763780400dfbffce": "required_session_missing",
-      "security_dc8486c1d61df62a22fd": "market_request_or_runtime_budget_exhausted",
-      "security_e19c7fe27fbcc4cd923d": "market_request_or_runtime_budget_exhausted",
-      "security_ef418f5ccc7dc5be8e65": "market_request_or_runtime_budget_exhausted",
-      "security_f18cd57a5e086583c861": "required_session_missing",
-      "security_fe4648901e7675f157fd": "market_request_or_runtime_budget_exhausted"
-    },
-    "http_requests": 296,
-    "last_attempt_at": "2026-12-05T00:18:56Z",
-    "last_success_at": "2026-12-02T14:41:06Z",
-    "provider_calls": 24,
-    "status": "degraded"
+    "exit_code": 0,
+    "failed_tickers": {},
+    "http_requests": 47,
+    "last_attempt_at": "2026-12-05T23:32:42Z",
+    "last_success_at": "2026-12-05T23:32:42Z",
+    "provider_calls": 2,
+    "status": "succeeded"
   },
   "research": {
     "discovery_status": "succeeded",

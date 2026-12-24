@@ -2,11 +2,12 @@
   "market": {
     "exit_code": 2,
     "failed_tickers": {
-      "security_9d4049ed6669a52815d6": "required_session_missing",
-      "security_b1f2c48e1a744f5ecf67": "required_session_missing"
+      "security_4935c6e39e38273a1731": "required_session_missing",
+      "security_61567714298b9563d1a9": "required_session_missing",
+      "security_ad5917642acbba28c1f2": "required_session_missing"
     },
-    "http_requests": 285,
-    "last_attempt_at": "2026-12-23T22:21:36Z",
+    "http_requests": 266,
+    "last_attempt_at": "2026-12-24T22:16:54Z",
     "last_success_at": "2026-12-19T20:39:27Z",
     "provider_calls": 15,
     "status": "degraded"

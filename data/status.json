@@ -1,18 +1,12 @@
 {
   "market": {
-    "exit_code": 2,
-    "failed_tickers": {
-      "security_2c779e81c27b78c556bb": "required_session_missing",
-      "security_9d4049ed6669a52815d6": "required_session_missing",
-      "security_ad5917642acbba28c1f2": "required_session_missing",
-      "security_f18cd57a5e086583c861": "required_session_missing",
-      "security_fe4648901e7675f157fd": "required_session_missing"
-    },
-    "http_requests": 288,
-    "last_attempt_at": "2026-12-31T22:54:10Z",
-    "last_success_at": "2026-12-29T22:54:33Z",
-    "provider_calls": 18,
-    "status": "degraded"
+    "exit_code": 0,
+    "failed_tickers": {},
+    "http_requests": 17,
+    "last_attempt_at": "2027-01-01T22:58:03Z",
+    "last_success_at": "2027-01-01T22:58:03Z",
+    "provider_calls": 1,
+    "status": "succeeded"
   },
   "research": {
     "discovery_status": "succeeded",
